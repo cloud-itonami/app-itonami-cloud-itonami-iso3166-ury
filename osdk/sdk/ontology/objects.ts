@@ -1,6 +1,6 @@
-export { ComplianceGovernor } from './objects/ComplianceGovernor.js';
-export { LocalContentRule } from './objects/LocalContentRule.js';
-export { OperatorBlueprint } from './objects/OperatorBlueprint.js';
-export { ProcurementRegistration } from './objects/ProcurementRegistration.js';
-export { RegulatoryChange } from './objects/RegulatoryChange.js';
-export { TaxRegistration } from './objects/TaxRegistration.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Iso3166UryConceptNode } from './objects/Iso3166UryConceptNode.js';
+export { Iso3166UryCrosswalkEdge } from './objects/Iso3166UryCrosswalkEdge.js';
+export { Iso3166UryReceipt } from './objects/Iso3166UryReceipt.js';
+export { Iso3166UrySchemeEntry } from './objects/Iso3166UrySchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
